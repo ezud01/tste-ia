@@ -1,0 +1,17 @@
+{
+  "name": "workspace-root",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Monorepo pnpm com um app React (Vite) e um app Spring Boot (Maven)",
+  "scripts": {
+    "dev:web": "pnpm --filter web dev",
+    "build:web": "pnpm --filter web build",
+    "lint:web": "pnpm --filter web lint",
+    "preview:web": "pnpm --filter web preview",
+
+    "dev:api": "pnpm --filter api dev",
+    "build:api": "pnpm --filter api build",
+    "test:api": "pnpm --filter api test",
+    "clean:api": "pnpm --filter api clean"
+  }
+}

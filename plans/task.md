@@ -1,0 +1,23 @@
+# Checklist de Desenvolvimento — Página de Login
+
+- [x] Instalar o Tailwind CSS e suas dependências no frontend (`apps/web`)
+- [x] Configurar o Tailwind CSS (`tailwind.config.js` e `postcss.config.js`)
+- [x] Configurar o arquivo CSS principal (`src/index.css` e Google Fonts)
+- [x] Desenvolver Componentes Atoms:
+  - [x] `Icon` (gerenciador de SVGs)
+  - [x] `Button` (botão principal verde)
+  - [x] `Input` (campo de texto escuro)
+  - [x] `Checkbox` (caixa de seleção personalizada)
+  - [x] `Link` (links de navegação rápidos)
+- [x] Desenvolver Componentes Molecules:
+  - [x] `FormField` (Label + Input)
+  - [x] `SocialButton` (botão de login social)
+- [x] Desenvolver Componentes Organisms:
+  - [x] `LoginForm` (formulário de login completo)
+  - [x] `AuthCard` (card de duas colunas com banner reutilizável)
+- [x] Desenvolver Componentes Templates:
+  - [x] `AuthLayout` (layout com background escuro e correntes decorativas)
+- [x] Desenvolver a Página:
+  - [x] `LoginPage` (conecta o template, card e form)
+- [x] Ajustar o ponto de entrada (`src/App.jsx`)
+- [x] Validar no navegador (`pnpm run dev:web`)

@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-brand-green: #76F784;
+  --color-brand-green-hover: #5ee86c;
+  --color-brand-dark: #080A0E;
+  --color-brand-card: #181F22;
+  --color-brand-input: #323842;
+  --font-sans: "Outfit", "Inter", "sans-serif";
+}
+
+body {
+  background-color: #080A0E;
+  color: #e4e4e7;
+  font-family: "Outfit", "Inter", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  min-height: 100vh;
+  overflow-x: hidden;
+}

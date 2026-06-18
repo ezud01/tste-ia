@@ -1,0 +1,12 @@
+{
+  "name": "api",
+  "private": true,
+  "version": "0.0.1",
+  "description": "Wrapper para permitir que o pnpm workspace dispare comandos do Maven (Spring Boot)",
+  "scripts": {
+    "dev": "./mvnw spring-boot:run",
+    "build": "./mvnw clean package",
+    "test": "./mvnw test",
+    "clean": "./mvnw clean"
+  }
+}
